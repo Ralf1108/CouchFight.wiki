@@ -11,31 +11,73 @@ Schläge direkt um dich herum. Viel Wucht, aber du musst nah ran.
 
 ### Bratpfanne
 
-<table><tr><td width="310"><img src="bilder/waffen/pan.gif" width="300" alt="Bratpfanne"></td><td>Schlag direkt vor dir, trifft alle Gegner im Schwung und schleudert sie weg. Keine Fernwirkung.<br><br><b>Schaden:</b>&nbsp;6 · <b>Schüsse/s:</b>&nbsp;2,1 · <b>Reichweite:</b>&nbsp;34 · <b>Schaden/s:</b>&nbsp;12,9<br><br><code>Startwaffe: Smutje</code> <code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/pan.gif" width="300" alt="Bratpfanne">
+
+Schlag direkt vor dir, trifft alle Gegner im Schwung und schleudert sie weg. Keine Fernwirkung.
+
+**Schaden:** 6 · **Schüsse/s:** 2,1 · **Reichweite:** 34 · **Schaden/s:** 12,9
+
+`Startwaffe: Smutje` `35 Münzen`
 
 ### Schlüsselbund
 
-<table><tr><td width="310"><img src="bilder/waffen/keys.gif" width="300" alt="Schlüsselbund"></td><td>Drei Schlüssel kreisen zwei Sekunden um dich und treffen alles, was sie berühren. Zielen ist egal.<br><br><b>Schaden:</b>&nbsp;3 × 3 · <b>Schüsse/s:</b>&nbsp;0,5 · <b>Reichweite:</b>&nbsp;32 · <b>Schaden/s:</b>&nbsp;12,5<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/keys.gif" width="300" alt="Schlüsselbund">
+
+Drei Schlüssel kreisen zwei Sekunden um dich und treffen alles, was sie berühren. Zielen ist egal.
+
+**Schaden:** 3 × 3 · **Schüsse/s:** 0,5 · **Reichweite:** 32 · **Schaden/s:** 12,5
+
+`45 Münzen`
 
 ### Besen
 
-<table><tr><td width="310"><img src="bilder/waffen/broom.gif" width="300" alt="Besen"></td><td>Ein weiter Schwung im Halbkreis vor dir. Trifft alles davor und fegt es ein Stück weg.<br><br><b>Schaden:</b>&nbsp;5 × 2,4 · <b>Schüsse/s:</b>&nbsp;2 · <b>Reichweite:</b>&nbsp;38 · <b>Schaden/s:</b>&nbsp;24<br><br><code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/broom.gif" width="300" alt="Besen">
+
+Ein weiter Schwung im Halbkreis vor dir. Trifft alles davor und fegt es ein Stück weg.
+
+**Schaden:** 5 × 2,4 · **Schüsse/s:** 2 · **Reichweite:** 38 · **Schaden/s:** 24
+
+`35 Münzen`
 
 ### Fliegenklatsche
 
-<table><tr><td width="310"><img src="bilder/waffen/swat.gif" width="300" alt="Fliegenklatsche"></td><td>Viele flinke Schläge direkt vor dir. Kaum Reichweite, dafür macht keine andere Waffe einem einzelnen Gegner so viel Schaden pro Sekunde.<br><br><b>Schaden:</b>&nbsp;3,4 · <b>Schüsse/s:</b>&nbsp;7,5 · <b>Reichweite:</b>&nbsp;30 · <b>Schaden/s:</b>&nbsp;25,5<br><br><code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/swat.gif" width="300" alt="Fliegenklatsche">
+
+Viele flinke Schläge direkt vor dir. Kaum Reichweite, dafür macht keine andere Waffe einem einzelnen Gegner so viel Schaden pro Sekunde.
+
+**Schaden:** 3,4 · **Schüsse/s:** 7,5 · **Reichweite:** 30 · **Schaden/s:** 25,5
+
+`35 Münzen`
 
 ### Nudelholz
 
-<table><tr><td width="310"><img src="bilder/waffen/pin.gif" width="300" alt="Nudelholz"></td><td>Ein langsamer, schwerer Hieb. Getroffene fliegen weit weg und taumeln danach gut anderthalb Sekunden.<br><br><b>Schaden:</b>&nbsp;9 · <b>Schüsse/s:</b>&nbsp;1,3 · <b>Reichweite:</b>&nbsp;30 · <b>Schaden/s:</b>&nbsp;11,7<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/pin.gif" width="300" alt="Nudelholz">
+
+Ein langsamer, schwerer Hieb. Getroffene fliegen weit weg und taumeln danach gut anderthalb Sekunden.
+
+**Schaden:** 9 · **Schüsse/s:** 1,3 · **Reichweite:** 30 · **Schaden/s:** 11,7
+
+`45 Münzen`
 
 ### Wischmopp
 
-<table><tr><td width="310"><img src="bilder/waffen/mop.gif" width="300" alt="Wischmopp"></td><td>Du wirbelst einmal im Kreis. Alles um dich herum wird getroffen, weggeschoben und kurz gebremst.<br><br><b>Schaden:</b>&nbsp;8 × 2,6 · <b>Schüsse/s:</b>&nbsp;1,8 · <b>Reichweite:</b>&nbsp;36 · <b>Schaden/s:</b>&nbsp;4,6<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/mop.gif" width="300" alt="Wischmopp">
+
+Du wirbelst einmal im Kreis. Alles um dich herum wird getroffen, weggeschoben und kurz gebremst.
+
+**Schaden:** 8 × 2,6 · **Schüsse/s:** 1,8 · **Reichweite:** 36 · **Schaden/s:** 4,6
+
+`40 Münzen`
 
 ### Bügeleisen
 
-<table><tr><td width="310"><img src="bilder/waffen/iron.gif" width="300" alt="Bügeleisen"></td><td>Ein Schlag direkt vor dir. Wer getroffen wird, brennt drei Sekunden und verliert dabei weiter Leben.<br><br><b>Schaden:</b>&nbsp;3,5 · <b>Schüsse/s:</b>&nbsp;2,5 · <b>Reichweite:</b>&nbsp;30 · <b>Schaden/s:</b>&nbsp;10,2<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/iron.gif" width="300" alt="Bügeleisen">
+
+Ein Schlag direkt vor dir. Wer getroffen wird, brennt drei Sekunden und verliert dabei weiter Leben.
+
+**Schaden:** 3,5 · **Schüsse/s:** 2,5 · **Reichweite:** 30 · **Schaden/s:** 10,2
+
+`40 Münzen`
 
 ## Geradeaus
 
@@ -43,35 +85,83 @@ Schusswaffen, die genau dorthin schießen, wo du hinzielst.
 
 ### Erbsenpistole
 
-<table><tr><td width="310"><img src="bilder/waffen/pistol.gif" width="300" alt="Erbsenpistole"></td><td>Eine Erbse pro Schuss, geradeaus und fast ohne Streuung. Verschwindet beim ersten Treffer.<br><br><b>Schaden:</b>&nbsp;2 · <b>Schüsse/s:</b>&nbsp;4 · <b>Reichweite:</b>&nbsp;190 · <b>Schaden/s:</b>&nbsp;8<br><br><code>Startwaffe: Polster, Krämer, Knöpfchen, Plumeau, Sparfuchs, Flora</code></td></tr></table>
+<img src="bilder/waffen/pistol.gif" width="300" alt="Erbsenpistole">
+
+Eine Erbse pro Schuss, geradeaus und fast ohne Streuung. Verschwindet beim ersten Treffer.
+
+**Schaden:** 2 · **Schüsse/s:** 4 · **Reichweite:** 190 · **Schaden/s:** 8
+
+`Startwaffe: Polster, Krämer, Knöpfchen, Plumeau, Sparfuchs, Flora`
 
 ### Rattermax
 
-<table><tr><td width="310"><img src="bilder/waffen/smg.gif" width="300" alt="Rattermax"></td><td>Dauerfeuer aus vielen kleinen Kugeln. Streut deutlich, einzelne Kugeln sind schwach.<br><br><b>Schaden:</b>&nbsp;1 · <b>Schüsse/s:</b>&nbsp;10 · <b>Reichweite:</b>&nbsp;150 · <b>Schaden/s:</b>&nbsp;10<br><br><code>Startwaffe: Funki</code> <code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/smg.gif" width="300" alt="Rattermax">
+
+Dauerfeuer aus vielen kleinen Kugeln. Streut deutlich, einzelne Kugeln sind schwach.
+
+**Schaden:** 1 · **Schüsse/s:** 10 · **Reichweite:** 150 · **Schaden/s:** 10
+
+`Startwaffe: Funki` `35 Münzen`
 
 ### Zwillingsschleuder
 
-<table><tr><td width="310"><img src="bilder/waffen/twin.gif" width="300" alt="Zwillingsschleuder"></td><td>Zwei Kugeln fliegen genau nebeneinander geradeaus.<br><br><b>Schaden:</b>&nbsp;2 × 1,3 · <b>Schüsse/s:</b>&nbsp;4,3 · <b>Reichweite:</b>&nbsp;165 · <b>Schaden/s:</b>&nbsp;11,1<br><br><code>Startwaffe: Flitzi</code> <code>30 Münzen</code></td></tr></table>
+<img src="bilder/waffen/twin.gif" width="300" alt="Zwillingsschleuder">
+
+Zwei Kugeln fliegen genau nebeneinander geradeaus.
+
+**Schaden:** 2 × 1,3 · **Schüsse/s:** 4,3 · **Reichweite:** 165 · **Schaden/s:** 11,1
+
+`Startwaffe: Flitzi` `30 Münzen`
 
 ### Dreierpack
 
-<table><tr><td width="310"><img src="bilder/waffen/burst.gif" width="300" alt="Dreierpack"></td><td>Ein Druck feuert drei Schüsse kurz hintereinander, danach eine Pause.<br><br><b>Schaden:</b>&nbsp;3 × 2 · <b>Schüsse/s:</b>&nbsp;1,8 · <b>Reichweite:</b>&nbsp;230 · <b>Schaden/s:</b>&nbsp;10,6<br><br><code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/burst.gif" width="300" alt="Dreierpack">
+
+Ein Druck feuert drei Schüsse kurz hintereinander, danach eine Pause.
+
+**Schaden:** 3 × 2 · **Schüsse/s:** 1,8 · **Reichweite:** 230 · **Schaden/s:** 10,6
+
+`35 Münzen`
 
 ### Nadelwerfer
 
-<table><tr><td width="310"><img src="bilder/waffen/needle.gif" width="300" alt="Nadelwerfer"></td><td>Eine sehr schnelle, genaue Nadel. Sie durchbohrt bis zu vier Gegner hintereinander.<br><br><b>Schaden:</b>&nbsp;3 · <b>Schüsse/s:</b>&nbsp;2,3 · <b>Reichweite:</b>&nbsp;430 · <b>Schaden/s:</b>&nbsp;6,9<br><br><code>Startwaffe: Brilli</code> <code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/needle.gif" width="300" alt="Nadelwerfer">
+
+Eine sehr schnelle, genaue Nadel. Sie durchbohrt bis zu vier Gegner hintereinander.
+
+**Schaden:** 3 · **Schüsse/s:** 2,3 · **Reichweite:** 430 · **Schaden/s:** 6,9
+
+`Startwaffe: Brilli` `40 Münzen`
 
 ### Seifenblaser
 
-<table><tr><td width="310"><img src="bilder/waffen/bubble.gif" width="300" alt="Seifenblaser"></td><td>Eine große Blase schwebt sehr langsam geradeaus. Trifft leicht, braucht aber lange bis zum Ziel.<br><br><b>Schaden:</b>&nbsp;4 · <b>Schüsse/s:</b>&nbsp;2 · <b>Reichweite:</b>&nbsp;270 · <b>Schaden/s:</b>&nbsp;8<br><br><code>Startwaffe: Schlummi</code> <code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/bubble.gif" width="300" alt="Seifenblaser">
+
+Eine große Blase schwebt sehr langsam geradeaus. Trifft leicht, braucht aber lange bis zum Ziel.
+
+**Schaden:** 4 · **Schüsse/s:** 2 · **Reichweite:** 270 · **Schaden/s:** 8
+
+`Startwaffe: Schlummi` `35 Münzen`
 
 ### Tackerkanone
 
-<table><tr><td width="310"><img src="bilder/waffen/tacker.gif" width="300" alt="Tackerkanone"></td><td>Ein Druck feuert fünf schnelle Klammern hintereinander, danach eine Pause.<br><br><b>Schaden:</b>&nbsp;5 × 1,1 · <b>Schüsse/s:</b>&nbsp;1,5 · <b>Reichweite:</b>&nbsp;130 · <b>Schaden/s:</b>&nbsp;8,3<br><br><code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/tacker.gif" width="300" alt="Tackerkanone">
+
+Ein Druck feuert fünf schnelle Klammern hintereinander, danach eine Pause.
+
+**Schaden:** 5 × 1,1 · **Schüsse/s:** 1,5 · **Reichweite:** 130 · **Schaden/s:** 8,3
+
+`35 Münzen`
 
 ### Laserpointer
 
-<table><tr><td width="310"><img src="bilder/waffen/laser.gif" width="300" alt="Laserpointer"></td><td>Viele sehr schnelle, völlig genaue Schüsse in einer Linie, fast durch den ganzen Raum.<br><br><b>Schaden:</b>&nbsp;1,1 · <b>Schüsse/s:</b>&nbsp;8,6 · <b>Reichweite:</b>&nbsp;450 · <b>Schaden/s:</b>&nbsp;9,4<br><br><code>50 Münzen</code></td></tr></table>
+<img src="bilder/waffen/laser.gif" width="300" alt="Laserpointer">
+
+Viele sehr schnelle, völlig genaue Schüsse in einer Linie, fast durch den ganzen Raum.
+
+**Schaden:** 1,1 · **Schüsse/s:** 8,6 · **Reichweite:** 450 · **Schaden/s:** 9,4
+
+`50 Münzen`
 
 ## Streuung
 
@@ -79,47 +169,113 @@ Schusswaffen, die in die Breite oder in mehrere Richtungen gehen. Gut gegen viel
 
 ### Streubüchse
 
-<table><tr><td width="310"><img src="bilder/waffen/shotgun.gif" width="300" alt="Streubüchse"></td><td>Fünf Kugeln auf einmal in einem breiten Fächer. Aus der Nähe treffen alle, weiter weg nur einzelne.<br><br><b>Schaden:</b>&nbsp;5 × 1,5 · <b>Schüsse/s:</b>&nbsp;1,6 · <b>Reichweite:</b>&nbsp;95 · <b>Schaden/s:</b>&nbsp;11,8<br><br><code>Startwaffe: Brummer</code> <code>30 Münzen</code></td></tr></table>
+<img src="bilder/waffen/shotgun.gif" width="300" alt="Streubüchse">
+
+Fünf Kugeln auf einmal in einem breiten Fächer. Aus der Nähe treffen alle, weiter weg nur einzelne.
+
+**Schaden:** 5 × 1,5 · **Schüsse/s:** 1,6 · **Reichweite:** 95 · **Schaden/s:** 11,8
+
+`Startwaffe: Brummer` `30 Münzen`
 
 ### Glutpuster
 
-<table><tr><td width="310"><img src="bilder/waffen/flame.gif" width="300" alt="Glutpuster"></td><td>Solange du feuerst, kommt ein Flammenstrahl. Er trifft alles im Weg, reicht aber nur wenige Schritte.<br><br><b>Schaden:</b>&nbsp;0,7 · <b>Schüsse/s:</b>&nbsp;20 · <b>Reichweite:</b>&nbsp;58 · <b>Schaden/s:</b>&nbsp;14<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/flame.gif" width="300" alt="Glutpuster">
+
+Solange du feuerst, kommt ein Flammenstrahl. Er trifft alles im Weg, reicht aber nur wenige Schritte.
+
+**Schaden:** 0,7 · **Schüsse/s:** 20 · **Reichweite:** 58 · **Schaden/s:** 14
+
+`45 Münzen`
 
 ### Rundumschlag
 
-<table><tr><td width="310"><img src="bilder/waffen/ring.gif" width="300" alt="Rundumschlag"></td><td>Zehn Kugeln fliegen gleichzeitig in alle Richtungen. Zielen ist egal, aber nah ran.<br><br><b>Schaden:</b>&nbsp;10 × 2 · <b>Schüsse/s:</b>&nbsp;1,5 · <b>Reichweite:</b>&nbsp;105 · <b>Schaden/s:</b>&nbsp;3<br><br><code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/ring.gif" width="300" alt="Rundumschlag">
+
+Zehn Kugeln fliegen gleichzeitig in alle Richtungen. Zielen ist egal, aber nah ran.
+
+**Schaden:** 10 × 2 · **Schüsse/s:** 1,5 · **Reichweite:** 105 · **Schaden/s:** 3
+
+`35 Münzen`
 
 ### Konfettikanone
 
-<table><tr><td width="310"><img src="bilder/waffen/confetti.gif" width="300" alt="Konfettikanone"></td><td>Zwölf Schnipsel sprühen unterschiedlich schnell in einem sehr breiten Fächer nach vorn.<br><br><b>Schaden:</b>&nbsp;12 × 1,1 · <b>Schüsse/s:</b>&nbsp;1,4 · <b>Reichweite:</b>&nbsp;95 · <b>Schaden/s:</b>&nbsp;18,9<br><br><code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/confetti.gif" width="300" alt="Konfettikanone">
+
+Zwölf Schnipsel sprühen unterschiedlich schnell in einem sehr breiten Fächer nach vorn.
+
+**Schaden:** 12 × 1,1 · **Schüsse/s:** 1,4 · **Reichweite:** 95 · **Schaden/s:** 18,9
+
+`35 Münzen`
 
 ### Chilistreuer
 
-<table><tr><td width="310"><img src="bilder/waffen/chili.gif" width="300" alt="Chilistreuer"></td><td>Vier Körner im Fächer. Getroffene Gegner brennen drei Sekunden und verlieren dabei weiter Leben.<br><br><b>Schaden:</b>&nbsp;4 × 0,6 · <b>Schüsse/s:</b>&nbsp;2,7 · <b>Reichweite:</b>&nbsp;100 · <b>Schaden/s:</b>&nbsp;8,2<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/chili.gif" width="300" alt="Chilistreuer">
+
+Vier Körner im Fächer. Getroffene Gegner brennen drei Sekunden und verlieren dabei weiter Leben.
+
+**Schaden:** 4 × 0,6 · **Schüsse/s:** 2,7 · **Reichweite:** 100 · **Schaden/s:** 8,2
+
+`40 Münzen`
 
 ### Doppelföhn
 
-<table><tr><td width="310"><img src="bilder/waffen/dual.gif" width="300" alt="Doppelföhn"></td><td>Zwei Kugeln gleichzeitig: eine nach vorn, eine genau nach hinten.<br><br><b>Schaden:</b>&nbsp;2 × 2,2 · <b>Schüsse/s:</b>&nbsp;4 · <b>Reichweite:</b>&nbsp;140 · <b>Schaden/s:</b>&nbsp;8,8<br><br><code>35 Münzen</code></td></tr></table>
+<img src="bilder/waffen/dual.gif" width="300" alt="Doppelföhn">
+
+Zwei Kugeln gleichzeitig: eine nach vorn, eine genau nach hinten.
+
+**Schaden:** 2 × 2,2 · **Schüsse/s:** 4 · **Reichweite:** 140 · **Schaden/s:** 8,8
+
+`35 Münzen`
 
 ### Megafon
 
-<table><tr><td width="310"><img src="bilder/waffen/mega.gif" width="300" alt="Megafon"></td><td>Eine Schallwelle wird im Flug immer breiter, geht durch alle Gegner und schiebt sie zurück.<br><br><b>Schaden:</b>&nbsp;2,5 · <b>Schüsse/s:</b>&nbsp;1,9 · <b>Reichweite:</b>&nbsp;160 · <b>Schaden/s:</b>&nbsp;4,7<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/mega.gif" width="300" alt="Megafon">
+
+Eine Schallwelle wird im Flug immer breiter, geht durch alle Gegner und schiebt sie zurück.
+
+**Schaden:** 2,5 · **Schüsse/s:** 1,9 · **Reichweite:** 160 · **Schaden/s:** 4,7
+
+`45 Münzen`
 
 ### Murmelbeutel
 
-<table><tr><td width="310"><img src="bilder/waffen/marble.gif" width="300" alt="Murmelbeutel"></td><td>Drei Murmeln im Fächer. Jede prallt bis zu dreimal von Wänden und Möbeln ab.<br><br><b>Schaden:</b>&nbsp;3 × 1,8 · <b>Schüsse/s:</b>&nbsp;2 · <b>Reichweite:</b>&nbsp;380 · <b>Schaden/s:</b>&nbsp;10,8<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/marble.gif" width="300" alt="Murmelbeutel">
+
+Drei Murmeln im Fächer. Jede prallt bis zu dreimal von Wänden und Möbeln ab.
+
+**Schaden:** 3 × 1,8 · **Schüsse/s:** 2 · **Reichweite:** 380 · **Schaden/s:** 10,8
+
+`40 Münzen`
 
 ### Kuckucksuhr
 
-<table><tr><td width="310"><img src="bilder/waffen/cuckoo.gif" width="300" alt="Kuckucksuhr"></td><td>Vier Kuckucke gleichzeitig: nach vorn, hinten, links und rechts. Jeder durchschlägt einen Gegner.<br><br><b>Schaden:</b>&nbsp;4 × 2,4 · <b>Schüsse/s:</b>&nbsp;2,5 · <b>Reichweite:</b>&nbsp;200 · <b>Schaden/s:</b>&nbsp;6<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/cuckoo.gif" width="300" alt="Kuckucksuhr">
+
+Vier Kuckucke gleichzeitig: nach vorn, hinten, links und rechts. Jeder durchschlägt einen Gegner.
+
+**Schaden:** 4 × 2,4 · **Schüsse/s:** 2,5 · **Reichweite:** 200 · **Schaden/s:** 6
+
+`45 Münzen`
 
 ### Wechselgeld
 
-<table><tr><td width="310"><img src="bilder/waffen/change.gif" width="300" alt="Wechselgeld"></td><td>Eine Handvoll Münzen im Fächer. Sie prallen einmal von Wänden und Möbeln ab. Zu kaufen gibt es das nicht.<br><br><b>Schaden:</b>&nbsp;3 × 1,2 · <b>Schüsse/s:</b>&nbsp;2,7 · <b>Reichweite:</b>&nbsp;150 · <b>Schaden/s:</b>&nbsp;9,8<br><br><code>Startwaffe: Viv</code> <code>Nicht zu kaufen</code></td></tr></table>
+<img src="bilder/waffen/change.gif" width="300" alt="Wechselgeld">
+
+Eine Handvoll Münzen im Fächer. Sie prallen einmal von Wänden und Möbeln ab. Zu kaufen gibt es das nicht.
+
+**Schaden:** 3 × 1,2 · **Schüsse/s:** 2,7 · **Reichweite:** 150 · **Schaden/s:** 9,8
+
+`Startwaffe: Viv` `Nicht zu kaufen`
 
 ### Pommes
 
-<table><tr><td width="310"><img src="bilder/waffen/fries.gif" width="300" alt="Pommes"></td><td>Eine Handvoll Pommes fliegt im schmalen Fächer, und das in schneller Folge. Jede einzelne ist leicht. Zu kaufen gibt es sie nicht.<br><br><b>Schaden:</b>&nbsp;3 × 1,1 · <b>Schüsse/s:</b>&nbsp;3,8 · <b>Reichweite:</b>&nbsp;170 · <b>Schaden/s:</b>&nbsp;12,4<br><br><code>Startwaffe: Mr. Pommes</code> <code>Nicht zu kaufen</code></td></tr></table>
+<img src="bilder/waffen/fries.gif" width="300" alt="Pommes">
+
+Eine Handvoll Pommes fliegt im schmalen Fächer, und das in schneller Folge. Jede einzelne ist leicht. Zu kaufen gibt es sie nicht.
+
+**Schaden:** 3 × 1,1 · **Schüsse/s:** 3,8 · **Reichweite:** 170 · **Schaden/s:** 12,4
+
+`Startwaffe: Mr. Pommes` `Nicht zu kaufen`
 
 ## Spezial
 
@@ -127,75 +283,183 @@ Schusswaffen mit Trick: Sie lenken, prallen ab, explodieren oder bremsen Gegner.
 
 ### Flummiwerfer
 
-<table><tr><td width="310"><img src="bilder/waffen/bouncer.gif" width="300" alt="Flummiwerfer"></td><td>Ein Gummiball, der bis zu viermal von Wänden und Möbeln abprallt. Gut um Ecken herum.<br><br><b>Schaden:</b>&nbsp;2 · <b>Schüsse/s:</b>&nbsp;2,7 · <b>Reichweite:</b>&nbsp;560 · <b>Schaden/s:</b>&nbsp;5,5<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/bouncer.gif" width="300" alt="Flummiwerfer">
+
+Ein Gummiball, der bis zu viermal von Wänden und Möbeln abprallt. Gut um Ecken herum.
+
+**Schaden:** 2 · **Schüsse/s:** 2,7 · **Reichweite:** 560 · **Schaden/s:** 5,5
+
+`40 Münzen`
 
 ### Korkenkanone
 
-<table><tr><td width="310"><img src="bilder/waffen/cannon.gif" width="300" alt="Korkenkanone"></td><td>Ein langsamer Korken, der beim Aufprall explodiert und alle Gegner ringsum trifft.<br><br><b>Schaden:</b>&nbsp;5 · <b>Schüsse/s:</b>&nbsp;1,2 · <b>Reichweite:</b>&nbsp;240 · <b>Schaden/s:</b>&nbsp;6<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/cannon.gif" width="300" alt="Korkenkanone">
+
+Ein langsamer Korken, der beim Aufprall explodiert und alle Gegner ringsum trifft.
+
+**Schaden:** 5 · **Schüsse/s:** 1,2 · **Reichweite:** 240 · **Schaden/s:** 6
+
+`45 Münzen`
 
 ### Wellenreiter
 
-<table><tr><td width="310"><img src="bilder/waffen/wave.gif" width="300" alt="Wellenreiter"></td><td>Eine Kugel fliegt in Schlangenlinien und streift so einen breiten Weg. Durchschlägt einen Gegner.<br><br><b>Schaden:</b>&nbsp;2,5 · <b>Schüsse/s:</b>&nbsp;3,3 · <b>Reichweite:</b>&nbsp;300 · <b>Schaden/s:</b>&nbsp;8,3<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/wave.gif" width="300" alt="Wellenreiter">
+
+Eine Kugel fliegt in Schlangenlinien und streift so einen breiten Weg. Durchschlägt einen Gegner.
+
+**Schaden:** 2,5 · **Schüsse/s:** 3,3 · **Reichweite:** 300 · **Schaden/s:** 8,3
+
+`40 Münzen`
 
 ### Spürnase
 
-<table><tr><td width="310"><img src="bilder/waffen/homing.gif" width="300" alt="Spürnase"></td><td>Kugeln lenken von selbst auf den nächsten Gegner in der Nähe. Grob zielen genügt.<br><br><b>Schaden:</b>&nbsp;1,5 · <b>Schüsse/s:</b>&nbsp;3,5 · <b>Reichweite:</b>&nbsp;320 · <b>Schaden/s:</b>&nbsp;5,3<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/homing.gif" width="300" alt="Spürnase">
+
+Kugeln lenken von selbst auf den nächsten Gegner in der Nähe. Grob zielen genügt.
+
+**Schaden:** 1,5 · **Schüsse/s:** 3,5 · **Reichweite:** 320 · **Schaden/s:** 5,3
+
+`45 Münzen`
 
 ### Bumerang-Bügel
 
-<table><tr><td width="310"><img src="bilder/waffen/boom.gif" width="300" alt="Bumerang-Bügel"></td><td>Fliegt ein Stück und kehrt zu dir zurück. Trifft alle Gegner auf dem Hin- und auf dem Rückweg.<br><br><b>Schaden:</b>&nbsp;2,5 · <b>Schüsse/s:</b>&nbsp;1,4 · <b>Reichweite:</b>&nbsp;150 · <b>Schaden/s:</b>&nbsp;6,8<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/boom.gif" width="300" alt="Bumerang-Bügel">
+
+Fliegt ein Stück und kehrt zu dir zurück. Trifft alle Gegner auf dem Hin- und auf dem Rückweg.
+
+**Schaden:** 2,5 · **Schüsse/s:** 1,4 · **Reichweite:** 150 · **Schaden/s:** 6,8
+
+`40 Münzen`
 
 ### Silvesterrakete
 
-<table><tr><td width="310"><img src="bilder/waffen/rocket.gif" width="300" alt="Silvesterrakete"></td><td>Startet langsam und wird immer schneller. Lenkt leicht nach und explodiert mit großem Umkreis.<br><br><b>Schaden:</b>&nbsp;7 · <b>Schüsse/s:</b>&nbsp;1 · <b>Reichweite:</b>&nbsp;300 · <b>Schaden/s:</b>&nbsp;6,8<br><br><code>55 Münzen</code></td></tr></table>
+<img src="bilder/waffen/rocket.gif" width="300" alt="Silvesterrakete">
+
+Startet langsam und wird immer schneller. Lenkt leicht nach und explodiert mit großem Umkreis.
+
+**Schaden:** 7 · **Schüsse/s:** 1 · **Reichweite:** 300 · **Schaden/s:** 6,8
+
+`55 Münzen`
 
 ### Reißzweckenmine
 
-<table><tr><td width="310"><img src="bilder/waffen/mine.gif" width="300" alt="Reißzweckenmine"></td><td>Rutscht ein kurzes Stück und bleibt sechs Sekunden liegen. Explodiert, sobald ein Gegner sie berührt.<br><br><b>Schaden:</b>&nbsp;8 · <b>Schüsse/s:</b>&nbsp;1,3 · <b>Reichweite:</b>&nbsp;50 · <b>Schaden/s:</b>&nbsp;10<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/mine.gif" width="300" alt="Reißzweckenmine">
+
+Rutscht ein kurzes Stück und bleibt sechs Sekunden liegen. Explodiert, sobald ein Gegner sie berührt.
+
+**Schaden:** 8 · **Schüsse/s:** 1,3 · **Reichweite:** 50 · **Schaden/s:** 10
+
+`45 Münzen`
 
 ### Klebespritze
 
-<table><tr><td width="310"><img src="bilder/waffen/glue.gif" width="300" alt="Klebespritze"></td><td>Ein Klecks geradeaus. Der getroffene Gegner läuft zwei Sekunden nur noch halb so schnell.<br><br><b>Schaden:</b>&nbsp;1,6 · <b>Schüsse/s:</b>&nbsp;3,8 · <b>Reichweite:</b>&nbsp;200 · <b>Schaden/s:</b>&nbsp;6<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/glue.gif" width="300" alt="Klebespritze">
+
+Ein Klecks geradeaus. Der getroffene Gegner läuft zwei Sekunden nur noch halb so schnell.
+
+**Schaden:** 1,6 · **Schüsse/s:** 3,8 · **Reichweite:** 200 · **Schaden/s:** 6
+
+`40 Münzen`
 
 ### Steckdosenblitz
 
-<table><tr><td width="310"><img src="bilder/waffen/spark.gif" width="300" alt="Steckdosenblitz"></td><td>Ein schneller Blitz. Nach dem Treffer springt er auf bis zu zwei weitere Gegner in der Nähe über.<br><br><b>Schaden:</b>&nbsp;1,8 · <b>Schüsse/s:</b>&nbsp;3 · <b>Reichweite:</b>&nbsp;150 · <b>Schaden/s:</b>&nbsp;5,4<br><br><code>50 Münzen</code></td></tr></table>
+<img src="bilder/waffen/spark.gif" width="300" alt="Steckdosenblitz">
+
+Ein schneller Blitz. Nach dem Treffer springt er auf bis zu zwei weitere Gegner in der Nähe über.
+
+**Schaden:** 1,8 · **Schüsse/s:** 3 · **Reichweite:** 150 · **Schaden/s:** 5,4
+
+`50 Münzen`
 
 ### Eierwerfer
 
-<table><tr><td width="310"><img src="bilder/waffen/egg.gif" width="300" alt="Eierwerfer"></td><td>Ein Ei geradeaus. Es zerplatzt beim Treffer, an der Wand oder am Ende in sechs Splitter rundum.<br><br><b>Schaden:</b>&nbsp;2,5 · <b>Schüsse/s:</b>&nbsp;1,7 · <b>Reichweite:</b>&nbsp;170 · <b>Schaden/s:</b>&nbsp;10,2<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/egg.gif" width="300" alt="Eierwerfer">
+
+Ein Ei geradeaus. Es zerplatzt beim Treffer, an der Wand oder am Ende in sechs Splitter rundum.
+
+**Schaden:** 2,5 · **Schüsse/s:** 1,7 · **Reichweite:** 170 · **Schaden/s:** 10,2
+
+`45 Münzen`
 
 ### Tellerwurf
 
-<table><tr><td width="310"><img src="bilder/waffen/plate.gif" width="300" alt="Tellerwurf"></td><td>Ein Teller fliegt durch alle Gegner und prallt dreimal ab. Nach jedem Abprall trifft er erneut.<br><br><b>Schaden:</b>&nbsp;3 · <b>Schüsse/s:</b>&nbsp;1,9 · <b>Reichweite:</b>&nbsp;420 · <b>Schaden/s:</b>&nbsp;5,6<br><br><code>45 Münzen</code></td></tr></table>
+<img src="bilder/waffen/plate.gif" width="300" alt="Tellerwurf">
+
+Ein Teller fliegt durch alle Gegner und prallt dreimal ab. Nach jedem Abprall trifft er erneut.
+
+**Schaden:** 3 · **Schüsse/s:** 1,9 · **Reichweite:** 420 · **Schaden/s:** 5,6
+
+`45 Münzen`
 
 ### Pömpel
 
-<table><tr><td width="310"><img src="bilder/waffen/plunger.gif" width="300" alt="Pömpel"></td><td>Fliegt ein Stück, saugt sich am ersten Gegner fest und reißt ihn zu dir heran. Gut zusammen mit Mitspielern im Nahkampf.<br><br><b>Schaden:</b>&nbsp;3 · <b>Schüsse/s:</b>&nbsp;2,5 · <b>Reichweite:</b>&nbsp;120 · <b>Schaden/s:</b>&nbsp;7,5<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/plunger.gif" width="300" alt="Pömpel">
+
+Fliegt ein Stück, saugt sich am ersten Gegner fest und reißt ihn zu dir heran. Gut zusammen mit Mitspielern im Nahkampf.
+
+**Schaden:** 3 · **Schüsse/s:** 2,5 · **Reichweite:** 120 · **Schaden/s:** 7,5
+
+`40 Münzen`
 
 ### Gartenschlauch
 
-<table><tr><td width="310"><img src="bilder/waffen/hose.gif" width="300" alt="Gartenschlauch"></td><td>Ein Dauerstrahl aus vielen Tropfen. Jeder Tropfen ist schwach, drückt den Gegner aber ein Stück zurück.<br><br><b>Schaden:</b>&nbsp;0,6 · <b>Schüsse/s:</b>&nbsp;15 · <b>Reichweite:</b>&nbsp;135 · <b>Schaden/s:</b>&nbsp;9<br><br><code>40 Münzen</code></td></tr></table>
+<img src="bilder/waffen/hose.gif" width="300" alt="Gartenschlauch">
+
+Ein Dauerstrahl aus vielen Tropfen. Jeder Tropfen ist schwach, drückt den Gegner aber ein Stück zurück.
+
+**Schaden:** 0,6 · **Schüsse/s:** 15 · **Reichweite:** 135 · **Schaden/s:** 9
+
+`40 Münzen`
 
 ### Wunderkerze
 
-<table><tr><td width="310"><img src="bilder/waffen/sparkler.gif" width="300" alt="Wunderkerze"></td><td>Zwei Funken sprühen seitlich weg und lenken dann auf Gegner. Getroffene brennen zwei Sekunden.<br><br><b>Schaden:</b>&nbsp;2 × 0,9 · <b>Schüsse/s:</b>&nbsp;5 · <b>Reichweite:</b>&nbsp;210 · <b>Schaden/s:</b>&nbsp;9<br><br><code>50 Münzen</code></td></tr></table>
+<img src="bilder/waffen/sparkler.gif" width="300" alt="Wunderkerze">
+
+Zwei Funken sprühen seitlich weg und lenken dann auf Gegner. Getroffene brennen zwei Sekunden.
+
+**Schaden:** 2 × 0,9 · **Schüsse/s:** 5 · **Reichweite:** 210 · **Schaden/s:** 9
+
+`50 Münzen`
 
 ### Seelenschussbogen
 
-<table><tr><td width="310"><img src="bilder/waffen/soul.gif" width="300" alt="Seelenschussbogen"></td><td>Drei blaue Pfeile prallen einmal ab oder durchschlagen einen Gegner. Bei der nächsten Berührung explodieren sie. Trifft das einen Gegner, bekommt jeder Spieler im Umkreis ein halbes Herz.<br><br><b>Schaden:</b>&nbsp;3 × 2 · <b>Schüsse/s:</b>&nbsp;1,4 · <b>Reichweite:</b>&nbsp;520 · <b>Schaden/s:</b>&nbsp;8,2<br><br><code>55 Münzen</code></td></tr></table>
+<img src="bilder/waffen/soul.gif" width="300" alt="Seelenschussbogen">
+
+Drei blaue Pfeile prallen einmal ab oder durchschlagen einen Gegner. Bei der nächsten Berührung explodieren sie. Trifft das einen Gegner, bekommt jeder Spieler im Umkreis ein halbes Herz.
+
+**Schaden:** 3 × 2 · **Schüsse/s:** 1,4 · **Reichweite:** 520 · **Schaden/s:** 8,2
+
+`55 Münzen`
 
 ### Bierflaschen
 
-<table><tr><td width="310"><img src="bilder/waffen/beer.gif" width="300" alt="Bierflaschen"></td><td>Eine Flasche fliegt geradeaus und zerspringt beim Treffer, an der Wand oder am Ende in sechs Scherben rundum. Zu kaufen gibt es sie nicht.<br><br><b>Schaden:</b>&nbsp;4 · <b>Schüsse/s:</b>&nbsp;1,7 · <b>Reichweite:</b>&nbsp;170 · <b>Schaden/s:</b>&nbsp;11,7<br><br><code>Startwaffe: Franz</code> <code>Nicht zu kaufen</code></td></tr></table>
+<img src="bilder/waffen/beer.gif" width="300" alt="Bierflaschen">
+
+Eine Flasche fliegt geradeaus und zerspringt beim Treffer, an der Wand oder am Ende in sechs Scherben rundum. Zu kaufen gibt es sie nicht.
+
+**Schaden:** 4 · **Schüsse/s:** 1,7 · **Reichweite:** 170 · **Schaden/s:** 11,7
+
+`Startwaffe: Franz` `Nicht zu kaufen`
 
 ### Handball
 
-<table><tr><td width="310"><img src="bilder/waffen/handball.gif" width="300" alt="Handball"></td><td>Ein harter Wurf geradeaus. Der Ball prallt zweimal von Wänden und Möbeln ab und stößt getroffene Gegner zurück. Zu kaufen gibt es ihn nicht.<br><br><b>Schaden:</b>&nbsp;3,4 · <b>Schüsse/s:</b>&nbsp;2 · <b>Reichweite:</b>&nbsp;230 · <b>Schaden/s:</b>&nbsp;6,8<br><br><code>Startwaffe: Orki</code> <code>Nicht zu kaufen</code></td></tr></table>
+<img src="bilder/waffen/handball.gif" width="300" alt="Handball">
+
+Ein harter Wurf geradeaus. Der Ball prallt zweimal von Wänden und Möbeln ab und stößt getroffene Gegner zurück. Zu kaufen gibt es ihn nicht.
+
+**Schaden:** 3,4 · **Schüsse/s:** 2 · **Reichweite:** 230 · **Schaden/s:** 6,8
+
+`Startwaffe: Orki` `Nicht zu kaufen`
 
 ### Computermaus
 
-<table><tr><td width="310"><img src="bilder/waffen/mouse.gif" width="300" alt="Computermaus"></td><td>Eine Computermaus fliegt geradeaus, das Kabel flattert hinterher. Wer getroffen wird, ist kurz langsamer. Zu kaufen gibt es sie nicht.<br><br><b>Schaden:</b>&nbsp;2,6 · <b>Schüsse/s:</b>&nbsp;2,7 · <b>Reichweite:</b>&nbsp;220 · <b>Schaden/s:</b>&nbsp;7,1<br><br><code>Startwaffe: Klicki</code> <code>Nicht zu kaufen</code></td></tr></table>
+<img src="bilder/waffen/mouse.gif" width="300" alt="Computermaus">
+
+Eine Computermaus fliegt geradeaus, das Kabel flattert hinterher. Wer getroffen wird, ist kurz langsamer. Zu kaufen gibt es sie nicht.
+
+**Schaden:** 2,6 · **Schüsse/s:** 2,7 · **Reichweite:** 220 · **Schaden/s:** 7,1
+
+`Startwaffe: Klicki` `Nicht zu kaufen`
 
 ---
 [Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)

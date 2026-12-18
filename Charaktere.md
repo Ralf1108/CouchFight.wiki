@@ -4,71 +4,173 @@ Vor dem Start wählt jeder seinen Charakter. Sie unterscheiden sich in Herzen, S
 
 ### Polster
 
-<table><tr><td width="310"><img src="bilder/charaktere/polster.gif" width="300" alt="Polster"></td><td>Ausgewogen: 4 Herzen und Erbsenpistole.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Erbsenpistole</code></td></tr></table>
+<img src="bilder/charaktere/polster.gif" width="300" alt="Polster">
+
+Ausgewogen: 4 Herzen und Erbsenpistole.
+
+**Herzen:** 4 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Erbsenpistole`
 
 ### Flitzi
 
-<table><tr><td width="310"><img src="bilder/charaktere/flitzi.gif" width="300" alt="Flitzi"></td><td>Flink, Sprint lädt schnell. Nur 3 Herzen.<br><br><b>Herzen:</b>&nbsp;3 · <b>Tempo:</b>&nbsp;+20&nbsp;% · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Zwillingsschleuder</code></td></tr></table>
+<img src="bilder/charaktere/flitzi.gif" width="300" alt="Flitzi">
+
+Flink, Sprint lädt schnell. Nur 3 Herzen.
+
+**Herzen:** 3 · **Tempo:** +20 % · **Schaden:** normal
+
+`Startwaffe: Zwillingsschleuder`
 
 ### Brummer
 
-<table><tr><td width="310"><img src="bilder/charaktere/brummer.gif" width="300" alt="Brummer"></td><td>5 Herzen und Streubüchse, dafür träge.<br><br><b>Herzen:</b>&nbsp;5 · <b>Tempo:</b>&nbsp;−14&nbsp;% · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Streubüchse</code></td></tr></table>
+<img src="bilder/charaktere/brummer.gif" width="300" alt="Brummer">
+
+5 Herzen und Streubüchse, dafür träge.
+
+**Herzen:** 5 · **Tempo:** −14 % · **Schaden:** normal
+
+`Startwaffe: Streubüchse`
 
 ### Krämer
 
-<table><tr><td width="310"><img src="bilder/charaktere/kraemer.gif" width="300" alt="Krämer"></td><td>Verschlechterungen bringen 25&nbsp;% mehr. Startet mit Schlüssel.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Erbsenpistole</code> <code>1 Schlüssel</code></td></tr></table>
+<img src="bilder/charaktere/kraemer.gif" width="300" alt="Krämer">
+
+Verschlechterungen bringen 25 % mehr. Startet mit Schlüssel.
+
+**Herzen:** 4 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Erbsenpistole` `1 Schlüssel`
 
 ### Knöpfchen
 
-<table><tr><td width="310"><img src="bilder/charaktere/knopf.gif" width="300" alt="Knöpfchen"></td><td>Winzig, aber 40&nbsp;% mehr Schaden. Nur 2 Herzen.<br><br><b>Herzen:</b>&nbsp;2 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;+40&nbsp;%<br><br><code>Startwaffe: Erbsenpistole</code></td></tr></table>
+<img src="bilder/charaktere/knopf.gif" width="300" alt="Knöpfchen">
+
+Winzig, aber 40 % mehr Schaden. Nur 2 Herzen.
+
+**Herzen:** 2 · **Tempo:** normal · **Schaden:** +40 %
+
+`Startwaffe: Erbsenpistole`
 
 ### Plumeau
 
-<table><tr><td width="310"><img src="bilder/charaktere/plumeau.gif" width="300" alt="Plumeau"></td><td>Dick gefüttert: Jeder Raum ein Treffer frei. Etwas träge.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;−10&nbsp;% · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Erbsenpistole</code></td></tr></table>
+<img src="bilder/charaktere/plumeau.gif" width="300" alt="Plumeau">
+
+Dick gefüttert: Jeder Raum ein Treffer frei. Etwas träge.
+
+**Herzen:** 4 · **Tempo:** −10 % · **Schaden:** normal
+
+`Startwaffe: Erbsenpistole`
 
 ### Schlummi
 
-<table><tr><td width="310"><img src="bilder/charaktere/schlummi.gif" width="300" alt="Schlummi"></td><td>Nach Treffern doppelt so lange geschützt. Schießt gemütlich.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Seifenblaser</code></td></tr></table>
+<img src="bilder/charaktere/schlummi.gif" width="300" alt="Schlummi">
+
+Nach Treffern doppelt so lange geschützt. Schießt gemütlich.
+
+**Herzen:** 4 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Seifenblaser`
 
 ### Brilli
 
-<table><tr><td width="310"><img src="bilder/charaktere/brilli.gif" width="300" alt="Brilli"></td><td>Scharfblick: Nadelwerfer und 25&nbsp;% mehr Reichweite. 3 Herzen.<br><br><b>Herzen:</b>&nbsp;3 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Nadelwerfer</code></td></tr></table>
+<img src="bilder/charaktere/brilli.gif" width="300" alt="Brilli">
+
+Scharfblick: Nadelwerfer und 25 % mehr Reichweite. 3 Herzen.
+
+**Herzen:** 3 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Nadelwerfer`
 
 ### Smutje
 
-<table><tr><td width="310"><img src="bilder/charaktere/smutje.gif" width="300" alt="Smutje"></td><td>5 Herzen und Bratpfanne. Muss nah ran.<br><br><b>Herzen:</b>&nbsp;5 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Bratpfanne</code></td></tr></table>
+<img src="bilder/charaktere/smutje.gif" width="300" alt="Smutje">
+
+5 Herzen und Bratpfanne. Muss nah ran.
+
+**Herzen:** 5 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Bratpfanne`
 
 ### Sparfuchs
 
-<table><tr><td width="310"><img src="bilder/charaktere/fuchs.gif" width="300" alt="Sparfuchs"></td><td>Startet mit 30 Münzen und zieht Beute von weiter her an.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Erbsenpistole</code> <code>30 Münzen</code></td></tr></table>
+<img src="bilder/charaktere/fuchs.gif" width="300" alt="Sparfuchs">
+
+Startet mit 30 Münzen und zieht Beute von weiter her an.
+
+**Herzen:** 4 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Erbsenpistole` `30 Münzen`
 
 ### Flora
 
-<table><tr><td width="310"><img src="bilder/charaktere/flora.gif" width="300" alt="Flora"></td><td>Blüht auf: Alle 15 Siege ein Herz zurück. 3 Herzen.<br><br><b>Herzen:</b>&nbsp;3 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Erbsenpistole</code></td></tr></table>
+<img src="bilder/charaktere/flora.gif" width="300" alt="Flora">
+
+Blüht auf: Alle 15 Siege ein Herz zurück. 3 Herzen.
+
+**Herzen:** 3 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Erbsenpistole`
 
 ### Funki
 
-<table><tr><td width="310"><img src="bilder/charaktere/funki.gif" width="300" alt="Funki"></td><td>Rattermax und 15&nbsp;% mehr Feuerrate. Nur 3 Herzen.<br><br><b>Herzen:</b>&nbsp;3 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Rattermax</code></td></tr></table>
+<img src="bilder/charaktere/funki.gif" width="300" alt="Funki">
+
+Rattermax und 15 % mehr Feuerrate. Nur 3 Herzen.
+
+**Herzen:** 3 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Rattermax`
 
 ### Viv
 
-<table><tr><td width="310"><img src="bilder/charaktere/viv.gif" width="300" alt="Viv"></td><td>Kasse unterm Arm, wirft mit Wechselgeld. Startet mit 15 Münzen.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Wechselgeld</code> <code>15 Münzen</code></td></tr></table>
+<img src="bilder/charaktere/viv.gif" width="300" alt="Viv">
+
+Kasse unterm Arm, wirft mit Wechselgeld. Startet mit 15 Münzen.
+
+**Herzen:** 4 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Wechselgeld` `15 Münzen`
 
 ### Franz
 
-<table><tr><td width="310"><img src="bilder/charaktere/franz.gif" width="300" alt="Franz"></td><td>5 Herzen und ein Kasten Bier: wirft mit Flaschen. Etwas träge.<br><br><b>Herzen:</b>&nbsp;5 · <b>Tempo:</b>&nbsp;−8&nbsp;% · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Bierflaschen</code></td></tr></table>
+<img src="bilder/charaktere/franz.gif" width="300" alt="Franz">
+
+5 Herzen und ein Kasten Bier: wirft mit Flaschen. Etwas träge.
+
+**Herzen:** 5 · **Tempo:** −8 % · **Schaden:** normal
+
+`Startwaffe: Bierflaschen`
 
 ### Mr. Pommes
 
-<table><tr><td width="310"><img src="bilder/charaktere/pommes.gif" width="300" alt="Mr. Pommes"></td><td>5 Herzen und eine Riesentüte Pommes: wirft mit Pommes.<br><br><b>Herzen:</b>&nbsp;5 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Pommes</code></td></tr></table>
+<img src="bilder/charaktere/pommes.gif" width="300" alt="Mr. Pommes">
+
+5 Herzen und eine Riesentüte Pommes: wirft mit Pommes.
+
+**Herzen:** 5 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Pommes`
 
 ### Orki
 
-<table><tr><td width="310"><img src="bilder/charaktere/orki.gif" width="300" alt="Orki"></td><td>Kuschelorca im Arm, wirft Handbälle. 20&nbsp;% schneller.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;+20&nbsp;% · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Handball</code></td></tr></table>
+<img src="bilder/charaktere/orki.gif" width="300" alt="Orki">
+
+Kuschelorca im Arm, wirft Handbälle. 20 % schneller.
+
+**Herzen:** 4 · **Tempo:** +20 % · **Schaden:** normal
+
+`Startwaffe: Handball`
 
 ### Klicki
 
-<table><tr><td width="310"><img src="bilder/charaktere/klicki.gif" width="300" alt="Klicki"></td><td>PC am Arm, Headset und Zahnspange: wirft Computermäuse.<br><br><b>Herzen:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;normal · <b>Schaden:</b>&nbsp;normal<br><br><code>Startwaffe: Computermaus</code></td></tr></table>
+<img src="bilder/charaktere/klicki.gif" width="300" alt="Klicki">
+
+PC am Arm, Headset und Zahnspange: wirft Computermäuse.
+
+**Herzen:** 4 · **Tempo:** normal · **Schaden:** normal
+
+`Startwaffe: Computermaus`
 
 ---
 [Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)

@@ -4,63 +4,153 @@ Mit jeder Ebene halten alle mehr aus. Die Werte gelten für Ebene 1 und die Schw
 
 ### Staubmaus
 
-<table><tr><td width="310"><img src="bilder/monster/crawler.gif" width="300" alt="Staubmaus"></td><td>Krabbelt in Schlangenlinien auf dich zu. Einzeln harmlos, im Rudel lästig. Rückwärts laufen und schießen.<br><br><b>Leben:</b>&nbsp;5 · <b>Tempo:</b>&nbsp;mittel<br><br><code>Wohnzimmer, Badezimmer, Keller, Kinderzimmer, Garten, Dachboden, Unterwasserwelt, Garage</code> <code>1–2 Münzen</code></td></tr></table>
+<img src="bilder/monster/crawler.gif" width="300" alt="Staubmaus">
+
+Krabbelt in Schlangenlinien auf dich zu. Einzeln harmlos, im Rudel lästig. Rückwärts laufen und schießen.
+
+**Leben:** 5 · **Tempo:** mittel
+
+`Wohnzimmer, Badezimmer, Keller, Kinderzimmer, Garten, Dachboden, Unterwasserwelt, Garage` `1–2 Münzen`
 
 ### Knallmotte
 
-<table><tr><td width="310"><img src="bilder/monster/buzzer.gif" width="300" alt="Knallmotte"></td><td>Fliegt über Möbel hinweg und explodiert, sobald sie dich erreicht. Schon ein Treffer oder zwei erledigen sie – lass sie nicht heran.<br><br><b>Leben:</b>&nbsp;2 · <b>Tempo:</b>&nbsp;schnell<br><br><code>überall</code> <code>0–1 Münzen</code></td></tr></table>
+<img src="bilder/monster/buzzer.gif" width="300" alt="Knallmotte">
+
+Fliegt über Möbel hinweg und explodiert, sobald sie dich erreicht. Schon ein Treffer oder zwei erledigen sie – lass sie nicht heran.
+
+**Leben:** 2 · **Tempo:** schnell
+
+`überall` `0–1 Münzen`
 
 ### Stachelkaktus
 
-<table><tr><td width="310"><img src="bilder/monster/spitter.gif" width="300" alt="Stachelkaktus"></td><td>Hält Abstand und schießt Stacheln auf dich. Nie lange stehen bleiben, hinter Möbeln bist du sicher.<br><br><b>Leben:</b>&nbsp;7 · <b>Tempo:</b>&nbsp;langsam<br><br><code>Wohnzimmer, Badezimmer, Keller, Kinderzimmer, Garten, Dachboden, Unterwasserwelt, Garage</code> <code>1–3 Münzen</code></td></tr></table>
+<img src="bilder/monster/spitter.gif" width="300" alt="Stachelkaktus">
+
+Hält Abstand und schießt Stacheln auf dich. Nie lange stehen bleiben, hinter Möbeln bist du sicher.
+
+**Leben:** 7 · **Tempo:** langsam
+
+`Wohnzimmer, Badezimmer, Keller, Kinderzimmer, Garten, Dachboden, Unterwasserwelt, Garage` `1–3 Münzen`
 
 ### Saugrobo
 
-<table><tr><td width="310"><img src="bilder/monster/charger.gif" width="300" alt="Saugrobo"></td><td>Kündigt sich mit einer roten Linie an und rast dann geradeaus. Zur Seite ausweichen und danach zuschlagen.<br><br><b>Leben:</b>&nbsp;10 · <b>Tempo:</b>&nbsp;langsam<br><br><code>überall</code> <code>2–3 Münzen</code></td></tr></table>
+<img src="bilder/monster/charger.gif" width="300" alt="Saugrobo">
+
+Kündigt sich mit einer roten Linie an und rast dann geradeaus. Zur Seite ausweichen und danach zuschlagen.
+
+**Leben:** 10 · **Tempo:** langsam
+
+`überall` `2–3 Münzen`
 
 ### Teigklops
 
-<table><tr><td width="310"><img src="bilder/monster/splitter.gif" width="300" alt="Teigklops"></td><td>Langsam und zäh. Besiegst du ihn, zerfällt er in zwei flinke Teigkrümel.<br><br><b>Leben:</b>&nbsp;8 · <b>Tempo:</b>&nbsp;langsam<br><br><code>Küche, Badezimmer, Keller, Garten, Dachboden, Unterwasserwelt, Garage</code> <code>1–2 Münzen</code></td></tr></table>
+<img src="bilder/monster/splitter.gif" width="300" alt="Teigklops">
+
+Langsam und zäh. Besiegst du ihn, zerfällt er in zwei flinke Teigkrümel.
+
+**Leben:** 8 · **Tempo:** langsam
+
+`Küche, Badezimmer, Keller, Garten, Dachboden, Unterwasserwelt, Garage` `1–2 Münzen`
 
 ### Teigkrümel
 
-<table><tr><td width="310"><img src="bilder/monster/crumb.gif" width="300" alt="Teigkrümel"></td><td>Klein und schnell, dafür hält er kaum etwas aus.<br><br><b>Leben:</b>&nbsp;2 · <b>Tempo:</b>&nbsp;schnell<br><br><code>Küche, Badezimmer, Keller, Kinderzimmer, Dachboden, Garage</code> <code>0–1 Münzen</code></td></tr></table>
+<img src="bilder/monster/crumb.gif" width="300" alt="Teigkrümel">
+
+Klein und schnell, dafür hält er kaum etwas aus.
+
+**Leben:** 2 · **Tempo:** schnell
+
+`Küche, Badezimmer, Keller, Kinderzimmer, Dachboden, Garage` `0–1 Münzen`
 
 ### Popcornmais
 
-<table><tr><td width="310"><img src="bilder/monster/popper.gif" width="300" alt="Popcornmais"></td><td>Hüpft ruckartig umher und platzt regelmäßig in sechs Körner rundum. Aus der Ferne sind die Lücken größer.<br><br><b>Leben:</b>&nbsp;6 · <b>Tempo:</b>&nbsp;schnell<br><br><code>Küche, Badezimmer, Keller, Kinderzimmer, Garten, Dachboden, Unterwasserwelt, Garage</code> <code>1–3 Münzen</code></td></tr></table>
+<img src="bilder/monster/popper.gif" width="300" alt="Popcornmais">
+
+Hüpft ruckartig umher und platzt regelmäßig in sechs Körner rundum. Aus der Ferne sind die Lücken größer.
+
+**Leben:** 6 · **Tempo:** schnell
+
+`Küche, Badezimmer, Keller, Kinderzimmer, Garten, Dachboden, Unterwasserwelt, Garage` `1–3 Münzen`
 
 ### Doppelgänger
 
-<table><tr><td width="310"><img src="bilder/monster/double.gif" width="300" alt="Doppelgänger"></td><td>Eine dunkle Kopie von dir, mit deinem Charakter und deiner Waffe. Hält Abstand und sprintet zur Seite, zielt aber nicht ganz genau.<br><br><b>Leben:</b>&nbsp;26 · <b>Tempo:</b>&nbsp;mittel<br><br><code>Spezialraum Doppelgänger</code> <code>8–10 Münzen</code></td></tr></table>
+<img src="bilder/monster/double.gif" width="300" alt="Doppelgänger">
+
+Eine dunkle Kopie von dir, mit deinem Charakter und deiner Waffe. Hält Abstand und sprintet zur Seite, zielt aber nicht ganz genau.
+
+**Leben:** 26 · **Tempo:** mittel
+
+`Spezialraum Doppelgänger` `8–10 Münzen`
 
 ### Mottennest
 
-<table><tr><td width="310"><img src="bilder/monster/nest.gif" width="300" alt="Mottennest"></td><td>Steht fest und brütet immer neue Knallmotten aus. Lässt sich nicht wegschieben. Zerstöre es zuerst, sonst nimmt der Schwarm kein Ende.<br><br><b>Leben:</b>&nbsp;16 · <b>Tempo:</b>&nbsp;langsam<br><br><code>Spezialraum Mottennester</code> <code>2–4 Münzen</code></td></tr></table>
+<img src="bilder/monster/nest.gif" width="300" alt="Mottennest">
+
+Steht fest und brütet immer neue Knallmotten aus. Lässt sich nicht wegschieben. Zerstöre es zuerst, sonst nimmt der Schwarm kein Ende.
+
+**Leben:** 16 · **Tempo:** langsam
+
+`Spezialraum Mottennester` `2–4 Münzen`
 
 ### Staubgespenst
 
-<table><tr><td width="310"><img src="bilder/monster/spook.gif" width="300" alt="Staubgespenst"></td><td>Schwebt herum, verblasst und taucht dicht neben dir wieder auf, dann schießt es einen Dreierfächer. Solange es blass ist, berührt es dich nicht.<br><br><b>Leben:</b>&nbsp;6 · <b>Tempo:</b>&nbsp;mittel<br><br><code>Spezialraum Geisterstunde, Dachboden</code> <code>1–3 Münzen</code></td></tr></table>
+<img src="bilder/monster/spook.gif" width="300" alt="Staubgespenst">
+
+Schwebt herum, verblasst und taucht dicht neben dir wieder auf, dann schießt es einen Dreierfächer. Solange es blass ist, berührt es dich nicht.
+
+**Leben:** 6 · **Tempo:** mittel
+
+`Spezialraum Geisterstunde, Dachboden` `1–3 Münzen`
 
 ### Seifenblase
 
-<table><tr><td width="310"><img src="bilder/monster/bubble.gif" width="300" alt="Seifenblase"></td><td>Treibt langsam auf dich zu. Platzt sie, fliegen sechs Spritzer rundum – also lieber aus der Ferne zerschießen.<br><br><b>Leben:</b>&nbsp;4 · <b>Tempo:</b>&nbsp;langsam<br><br><code>Spezialraum Schaumparty, Garten, Unterwasserwelt</code> <code>1–2 Münzen</code></td></tr></table>
+<img src="bilder/monster/bubble.gif" width="300" alt="Seifenblase">
+
+Treibt langsam auf dich zu. Platzt sie, fliegen sechs Spritzer rundum – also lieber aus der Ferne zerschießen.
+
+**Leben:** 4 · **Tempo:** langsam
+
+`Spezialraum Schaumparty, Garten, Unterwasserwelt` `1–2 Münzen`
 
 ### Pfefferstreuer
 
-<table><tr><td width="310"><img src="bilder/monster/shaker.gif" width="300" alt="Pfefferstreuer"></td><td>Steht fest und streut nach jeder Pause eine drehende Doppelspur aus Pfefferkörnern. Lauf mit der Drehung und greif in der Pause an.<br><br><b>Leben:</b>&nbsp;14 · <b>Tempo:</b>&nbsp;langsam<br><br><code>Spezialraum Pfefferregen</code> <code>2–4 Münzen</code></td></tr></table>
+<img src="bilder/monster/shaker.gif" width="300" alt="Pfefferstreuer">
+
+Steht fest und streut nach jeder Pause eine drehende Doppelspur aus Pfefferkörnern. Lauf mit der Drehung und greif in der Pause an.
+
+**Leben:** 14 · **Tempo:** langsam
+
+`Spezialraum Pfefferregen` `2–4 Münzen`
 
 ### Stinkesocke
 
-<table><tr><td width="310"><img src="bilder/monster/sock.gif" width="300" alt="Stinkesocke"></td><td>Duckt sich kurz und springt dann mit einem Satz auf dich zu. Einen Schritt zur Seite, und sie landet daneben.<br><br><b>Leben:</b>&nbsp;5 · <b>Tempo:</b>&nbsp;langsam<br><br><code>Spezialraum Waschtag, Kinderzimmer</code> <code>1–2 Münzen</code></td></tr></table>
+<img src="bilder/monster/sock.gif" width="300" alt="Stinkesocke">
+
+Duckt sich kurz und springt dann mit einem Satz auf dich zu. Einen Schritt zur Seite, und sie landet daneben.
+
+**Leben:** 5 · **Tempo:** langsam
+
+`Spezialraum Waschtag, Kinderzimmer` `1–2 Münzen`
 
 ### Wäscheberg
 
-<table><tr><td width="310"><img src="bilder/monster/pile.gif" width="300" alt="Wäscheberg"></td><td>Langsam und zäh. Wirft Sockenknäuel auf den markierten Kreis und entlässt zwei Stinkesocken, wenn er besiegt ist.<br><br><b>Leben:</b>&nbsp;22 · <b>Tempo:</b>&nbsp;langsam<br><br><code>Spezialraum Waschtag</code> <code>3–5 Münzen</code></td></tr></table>
+<img src="bilder/monster/pile.gif" width="300" alt="Wäscheberg">
+
+Langsam und zäh. Wirft Sockenknäuel auf den markierten Kreis und entlässt zwei Stinkesocken, wenn er besiegt ist.
+
+**Leben:** 22 · **Tempo:** langsam
+
+`Spezialraum Waschtag` `3–5 Münzen`
 
 ### Sparschwein
 
-<table><tr><td width="310"><img src="bilder/monster/piggy.gif" width="300" alt="Sparschwein"></td><td>Greift nicht an, sondern flieht vor dir. Bei Treffern fallen Münzen heraus, besiegt lässt es eine Verbesserung fallen. Nach kurzer Zeit blinkt es und türmt.<br><br><b>Leben:</b>&nbsp;40 · <b>Tempo:</b>&nbsp;schnell<br><br><code>Spezialraum Schweinejagd</code> <code>8–10 Münzen</code></td></tr></table>
+<img src="bilder/monster/piggy.gif" width="300" alt="Sparschwein">
+
+Greift nicht an, sondern flieht vor dir. Bei Treffern fallen Münzen heraus, besiegt lässt es eine Verbesserung fallen. Nach kurzer Zeit blinkt es und türmt.
+
+**Leben:** 40 · **Tempo:** schnell
+
+`Spezialraum Schweinejagd` `8–10 Münzen`
 
 ---
 [Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)
