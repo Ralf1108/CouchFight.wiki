@@ -1,6 +1,8 @@
-*Am Ende jeder Ebene.* So steht es auch im Lexikon im Hauptmenü des Spiels. Alle Bilder sind echte Spielszenen.
+*Am Ende jeder Ebene.* 9 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
 
 Jede Ebene endet mit einem Endgegner. In einem Lauf triffst du auf alle neun; sind sie besiegt, hast du gewonnen. Je zwei tauschen von Lauf zu Lauf die Reihenfolge, der Fischkopf wartet immer zuletzt. Zu mehreren halten sie mehr aus (40 % je weiterem Spieler) und schießen zwischendurch auch auf alle, die sie gerade nicht verfolgen.
+
+> [Wollmaus-König](#wollmaus-könig) · [Brummbär Balduin](#brummbär-balduin) · [Toaster-Tyrann](#toaster-tyrann) · [Zwergenkönig Zipfel](#zwergenkönig-zipfel) · [Quietsche-Admiral](#quietsche-admiral) · [Laken-Lord](#laken-lord) · [Schleudergang](#schleudergang) · [Magnet-Magnus](#magnet-magnus) · [Fischkopf Flossbert](#fischkopf-flossbert)
 
 ### Wollmaus-König
 
@@ -93,4 +95,4 @@ Schwimmt um euch herum, zielt dann mit einer roten Linie und schießt quer durch
 `Ebene 9: Unterwasserwelt` `26–30 Münzen`
 
 ---
-[Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)
+[← Monster](Monster) · [Übersicht](Home) · [Ebenen →](Ebenen) · [▶ Jetzt spielen](https://ralf1108.github.io/CouchFight/)

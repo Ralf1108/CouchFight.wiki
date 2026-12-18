@@ -1,6 +1,8 @@
-*Wen du spielen kannst.* So steht es auch im Lexikon im Hauptmenü des Spiels. Alle Bilder sind echte Spielszenen.
+*Wen du spielen kannst.* 17 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
 
 Vor dem Start wählt jeder seinen Charakter. Sie unterscheiden sich in Herzen, Startwaffe und einer Besonderheit. Die Farbe hängt vom Spielerplatz ab.
+
+> [Polster](#polster) · [Flitzi](#flitzi) · [Brummer](#brummer) · [Krämer](#krämer) · [Knöpfchen](#knöpfchen) · [Plumeau](#plumeau) · [Schlummi](#schlummi) · [Brilli](#brilli) · [Smutje](#smutje) · [Sparfuchs](#sparfuchs) · [Flora](#flora) · [Funki](#funki) · [Viv](#viv) · [Franz](#franz) · [Mr. Pommes](#mr-pommes) · [Orki](#orki) · [Klicki](#klicki)
 
 ### Polster
 
@@ -173,4 +175,4 @@ PC am Arm, Headset und Zahnspange: wirft Computermäuse.
 `Startwaffe: Computermaus`
 
 ---
-[Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)
+[Übersicht](Home) · [Waffen →](Waffen) · [▶ Jetzt spielen](https://ralf1108.github.io/CouchFight/)

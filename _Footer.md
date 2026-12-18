@@ -1,0 +1,1 @@
+Erzeugt aus dem Lexikon des Spiels (`node tools/wiki/build.mjs`). Änderungen bitte im Spiel, nicht hier. · [Spiel](https://ralf1108.github.io/CouchFight/) · [Quellcode](https://github.com/Ralf1108/CouchFight)

@@ -1,6 +1,8 @@
-*Wer dir im Weg steht.* So steht es auch im Lexikon im Hauptmenü des Spiels. Alle Bilder sind echte Spielszenen.
+*Wer dir im Weg steht.* 15 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
 
 Mit jeder Ebene halten alle mehr aus. Die Werte gelten für Ebene 1 und die Schwierigkeit Leicht. Je weiterer Spieler kommen 35 % mehr Gegner, die aber nichts fallen lassen.
+
+> [Staubmaus](#staubmaus) · [Knallmotte](#knallmotte) · [Stachelkaktus](#stachelkaktus) · [Saugrobo](#saugrobo) · [Teigklops](#teigklops) · [Teigkrümel](#teigkrümel) · [Popcornmais](#popcornmais) · [Doppelgänger](#doppelgänger) · [Mottennest](#mottennest) · [Staubgespenst](#staubgespenst) · [Seifenblase](#seifenblase) · [Pfefferstreuer](#pfefferstreuer) · [Stinkesocke](#stinkesocke) · [Wäscheberg](#wäscheberg) · [Sparschwein](#sparschwein)
 
 ### Staubmaus
 
@@ -153,4 +155,4 @@ Greift nicht an, sondern flieht vor dir. Bei Treffern fallen Münzen heraus, bes
 `Spezialraum Schweinejagd` `8–10 Münzen`
 
 ---
-[Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)
+[← Fähigkeiten](Fähigkeiten) · [Übersicht](Home) · [Endgegner →](Endgegner) · [▶ Jetzt spielen](https://ralf1108.github.io/CouchFight/)

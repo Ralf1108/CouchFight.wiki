@@ -1,10 +1,12 @@
-*Verbesserungen, Verschlechterungen und Fundstücke.* So steht es auch im Lexikon im Hauptmenü des Spiels. Alle Bilder sind echte Spielszenen.
+*Verbesserungen, Verschlechterungen und Fundstücke.* 42 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
 
-[Verbesserungen](#verbesserungen) · [Verschlechterungen](#verschlechterungen) · [Fundstücke](#fundstücke)
+**Abschnitte:** [Verbesserungen](#verbesserungen) (15) · [Verschlechterungen](#verschlechterungen) (22) · [Fundstücke](#fundstücke) (5)
 
 ## Verbesserungen
 
 Helfen dir bis zum Ende des Laufs. Jede kannst du bis zu 2× haben, dann summiert sich die Wirkung (Magnetgürtel nur 1×). Es gibt sie beim Händler, in Truhen und vom Endgegner.
+
+> [Flinkfuß](#flinkfuß) · [Scharfschliff](#scharfschliff) · [Zusatzherz](#zusatzherz) · [Schnellfinger](#schnellfinger) · [Fernrohr](#fernrohr) · [Zweitlauf](#zweitlauf) · [Herzdieb](#herzdieb) · [Magnetgürtel](#magnetgürtel) · [Kissenpanzer](#kissenpanzer) · [Rempler](#rempler) · [Federkern](#federkern) · [Bohrspitze](#bohrspitze) · [Knallkissen](#knallkissen) · [Turnschuhe](#turnschuhe) · [Vierblättriger Klee](#vierblättriger-klee)
 
 ### Flinkfuß
 
@@ -129,6 +131,8 @@ Glück: Was du besiegst oder öffnest, gibt 20 % mehr, und öfter Gutes.
 ## Verschlechterungen
 
 Schwächen das ganze Team, solange ihr sie tragt. Beim Händler werden sie zu Geld, und zwar für jeden Spieler, der lebt. Liegt eine am Boden, bleibt sie dort, bis jemand sie aufhebt.
+
+> [Bleigewicht](#bleigewicht) · [Stumpfes Pulver](#stumpfes-pulver) · [Löchriger Beutel](#löchriger-beutel) · [Glasherz](#glasherz) · [Zitterhand](#zitterhand) · [Trübe Linse](#trübe-linse) · [Träger Abzug](#träger-abzug) · [Herzloser Fluch](#herzloser-fluch) · [Rutschsocken](#rutschsocken) · [Zornige Brut](#zornige-brut) · [Wadenkrampf](#wadenkrampf) · [Scharfe Brise](#scharfe-brise) · [Wucherzins](#wucherzins) · [Dünne Haut](#dünne-haut) · [Kurzer Atem](#kurzer-atem) · [Münzmotte](#münzmotte) · [Lockvogel](#lockvogel) · [Schwere Tasche](#schwere-tasche) · [Volle Taschen](#volle-taschen) · [Türzoll](#türzoll) · [Aufgedrehte Brut](#aufgedrehte-brut) · [Dreiblättriger Klee](#dreiblättriger-klee)
 
 ### Bleigewicht
 
@@ -310,6 +314,8 @@ Pech: Gegner, Kisten und Truhen geben nur halb so viel, und seltener Gutes.
 
 Meist lassen Gegner sie fallen. Du hebst sie im Vorbeigehen auf. Herzen und Totem gehören nur dir, Münzen bekommen alle, die leben.
 
+> [Münzen](#münzen) · [Herz](#herz) · [Goldenes Herz](#goldenes-herz) · [Blaues Herz](#blaues-herz) · [Totem](#totem)
+
 ### Münzen
 
 <img src="bilder/faehigkeiten/coins.gif" width="300" alt="Münzen">
@@ -341,4 +347,4 @@ Kommt hinter deine normalen Herzen und fängt einen ganzen Treffer ab, dann ist 
 Sehr selten. Wirst du ausgeknockt, stehst du sofort mit vollen Herzen wieder auf und bist kurz unverwundbar. Du kannst nur eines tragen.
 
 ---
-[Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)
+[← Waffen](Waffen) · [Übersicht](Home) · [Monster →](Monster) · [▶ Jetzt spielen](https://ralf1108.github.io/CouchFight/)

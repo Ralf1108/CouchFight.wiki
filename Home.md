@@ -1,46 +1,69 @@
-**CouchFight** ist ein Browserspiel: ein Twin-Stick-Roguelite für bis zu vier Spieler auf dem Sofa oder online, quer durch eine Wohnung.
-Du kämpfst dich durch 9 Ebenen vom Wohnzimmer bis zur Unterwasserwelt und entscheidest bei jeder Beute, ob sich die Verschlechterung lohnt.
+**CouchFight** ist ein Browserspiel für die Couch: Bis zu vier Sofakissen-Helden räumen Zimmer für Zimmer eine Wohnung auf, an einem Gerät oder online.
+Du kämpfst dich durch 9 Ebenen vom Wohnzimmer bis zur Unterwasserwelt. Gegner lassen Verschlechterungen fallen: Wer sie trägt, kämpft schwächer, bekommt im Laden aber gutes Geld dafür.
 
-**[Jetzt spielen](https://ralf1108.github.io/CouchFight/)** · [Quellcode und Anleitung](https://github.com/Ralf1108/CouchFight)
+**[▶ Jetzt spielen](https://ralf1108.github.io/CouchFight/)** – läuft sofort im Browser, am Rechner und am Handy, ohne Anmeldung.
 
-Dieses Wiki ist das Lexikon aus dem Spiel: 17 Charaktere, 44 Waffen, 15 Monster, 9 Endgegner und alles, was du unterwegs findest.
-Jedes Bild ist eine kurze Szene, die die echte Spiellogik rechnet.
+Dieses Wiki ist das Lexikon aus dem Spiel zum Nachschlagen: 17 Charaktere, 44 Waffen, 15 Monster, 9 Endgegner und alles, was du unterwegs findest.
+
+**Schnell zu:** [Charaktere](Charaktere) · [Waffen](Waffen) · [Fähigkeiten](Fähigkeiten) · [Monster](Monster) · [Endgegner](Endgegner) · [Ebenen](Ebenen) · [Räume](Räume) · [Möbel](Möbel)
+
+## So spielst du
+
+1. Spiel öffnen, Charakter und Schwierigkeit wählen, starten.
+2. Alle Gegner im Raum besiegen, dann durch die Tür. Zu mehreren geht es weiter, sobald alle an der Tür stehen.
+3. Das Schild über der Tür zeigt, was kommt: Schwerter = Kampfraum, Stern = Spezialraum, Münze = Laden, Totenkopf = Endgegner.
+4. Im Laden Verschlechterungen verkaufen und Waffen, Verbesserungen und Herzen kaufen.
+5. Nach dem Endgegner kommt die nächste Ebene. Nach allen 9 hast du gewonnen.
+
+Steuerung, Mehrspieler und Tipps stehen in der [Anleitung auf der Startseite](https://github.com/Ralf1108/CouchFight#so-gehts-los).
+
+## Nachschlagen
 
 ### [Charaktere](Charaktere)
 
 [<img src="bilder/charaktere/smutje.gif" width="300" alt="Charaktere">](Charaktere)
 
-Wen du spielen kannst (17 Einträge)
+Wen du spielen kannst · [17 Einträge ansehen](Charaktere)
 
 ### [Waffen](Waffen)
 
 [<img src="bilder/waffen/rocket.gif" width="300" alt="Waffen">](Waffen)
 
-Womit du kämpfst (44 Einträge)
+Womit du kämpfst · [44 Einträge ansehen](Waffen)
 
 ### [Fähigkeiten](Fähigkeiten)
 
 [<img src="bilder/faehigkeiten/extra.gif" width="300" alt="Fähigkeiten">](Fähigkeiten)
 
-Verbesserungen, Verschlechterungen und Fundstücke (42 Einträge)
+Verbesserungen, Verschlechterungen und Fundstücke · [42 Einträge ansehen](Fähigkeiten)
 
 ### [Monster](Monster)
 
 [<img src="bilder/monster/crawler.gif" width="300" alt="Monster">](Monster)
 
-Wer dir im Weg steht (15 Einträge)
+Wer dir im Weg steht · [15 Einträge ansehen](Monster)
 
 ### [Endgegner](Endgegner)
 
 [<img src="bilder/bosse/duck.gif" width="300" alt="Endgegner">](Endgegner)
 
-Am Ende jeder Ebene (9 Einträge)
+Am Ende jeder Ebene · [9 Einträge ansehen](Endgegner)
 
-### [Level](Level)
+### [Ebenen](Ebenen)
 
-[<img src="bilder/level/lava.gif" width="260" alt="Level">](Level)
+[<img src="bilder/level/sea.gif" width="260" alt="Ebenen">](Ebenen)
 
-Ebenen und Räume (54 Einträge)
+Neun Welten vom Wohnzimmer bis unter Wasser · [9 Einträge ansehen](Ebenen)
 
+### [Räume](Räume)
 
-*Erzeugt aus dem Spiel mit `node tools/wiki/build.mjs`. Änderungen bitte im Spiel (`src/client/lexikon.js`), nicht hier.*
+[<img src="bilder/level/lava.gif" width="260" alt="Räume">](Räume)
+
+Kampfraum, Laden und alle Spezialräume · [19 Einträge ansehen](Räume)
+
+### [Möbel](Möbel)
+
+[<img src="bilder/level/stove.gif" width="260" alt="Möbel">](Möbel)
+
+Was leuchtet, kannst du benutzen · [26 Einträge ansehen](Möbel)
+

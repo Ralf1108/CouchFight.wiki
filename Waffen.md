@@ -1,13 +1,14 @@
-*Womit du kämpfst.* So steht es auch im Lexikon im Hauptmenü des Spiels. Alle Bilder sind echte Spielszenen.
+*Womit du kämpfst.* 44 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
 
-[Nahkampf](#nahkampf) · [Geradeaus](#geradeaus) · [Streuung](#streuung) · [Spezial](#spezial)
+**Abschnitte:** [Nahkampf](#nahkampf) (7) · [Geradeaus](#geradeaus) (8) · [Streuung](#streuung) (11) · [Spezial](#spezial) (18)
 
 Du trägst immer eine Waffe. Neue gibt es beim Händler und in Truhen. Zur Reichweite: Ein Raum ist 480 breit. Schaden/s gilt für einen einzelnen Gegner aus der Nähe; wer rundum oder durch Gegner hindurch trifft, schafft gegen Gruppen mehr.
-
 
 ## Nahkampf
 
 Schläge direkt um dich herum. Viel Wucht, aber du musst nah ran.
+
+> [Bratpfanne](#bratpfanne) · [Schlüsselbund](#schlüsselbund) · [Besen](#besen) · [Fliegenklatsche](#fliegenklatsche) · [Nudelholz](#nudelholz) · [Wischmopp](#wischmopp) · [Bügeleisen](#bügeleisen)
 
 ### Bratpfanne
 
@@ -82,6 +83,8 @@ Ein Schlag direkt vor dir. Wer getroffen wird, brennt drei Sekunden und verliert
 ## Geradeaus
 
 Schusswaffen, die genau dorthin schießen, wo du hinzielst.
+
+> [Erbsenpistole](#erbsenpistole) · [Rattermax](#rattermax) · [Zwillingsschleuder](#zwillingsschleuder) · [Dreierpack](#dreierpack) · [Nadelwerfer](#nadelwerfer) · [Seifenblaser](#seifenblaser) · [Tackerkanone](#tackerkanone) · [Laserpointer](#laserpointer)
 
 ### Erbsenpistole
 
@@ -166,6 +169,8 @@ Viele sehr schnelle, völlig genaue Schüsse in einer Linie, fast durch den ganz
 ## Streuung
 
 Schusswaffen, die in die Breite oder in mehrere Richtungen gehen. Gut gegen viele Gegner.
+
+> [Streubüchse](#streubüchse) · [Glutpuster](#glutpuster) · [Rundumschlag](#rundumschlag) · [Konfettikanone](#konfettikanone) · [Chilistreuer](#chilistreuer) · [Doppelföhn](#doppelföhn) · [Megafon](#megafon) · [Murmelbeutel](#murmelbeutel) · [Kuckucksuhr](#kuckucksuhr) · [Wechselgeld](#wechselgeld) · [Pommes](#pommes)
 
 ### Streubüchse
 
@@ -280,6 +285,8 @@ Eine Handvoll Pommes fliegt im schmalen Fächer, und das in schneller Folge. Jed
 ## Spezial
 
 Schusswaffen mit Trick: Sie lenken, prallen ab, explodieren oder bremsen Gegner.
+
+> [Flummiwerfer](#flummiwerfer) · [Korkenkanone](#korkenkanone) · [Wellenreiter](#wellenreiter) · [Spürnase](#spürnase) · [Bumerang-Bügel](#bumerang-bügel) · [Silvesterrakete](#silvesterrakete) · [Reißzweckenmine](#reißzweckenmine) · [Klebespritze](#klebespritze) · [Steckdosenblitz](#steckdosenblitz) · [Eierwerfer](#eierwerfer) · [Tellerwurf](#tellerwurf) · [Pömpel](#pömpel) · [Gartenschlauch](#gartenschlauch) · [Wunderkerze](#wunderkerze) · [Seelenschussbogen](#seelenschussbogen) · [Bierflaschen](#bierflaschen) · [Handball](#handball) · [Computermaus](#computermaus)
 
 ### Flummiwerfer
 
@@ -462,4 +469,4 @@ Eine Computermaus fliegt geradeaus, das Kabel flattert hinterher. Wer getroffen 
 `Startwaffe: Klicki` `Nicht zu kaufen`
 
 ---
-[Zurück zur Übersicht](Home) · [Jetzt spielen](https://ralf1108.github.io/CouchFight/)
+[← Charaktere](Charaktere) · [Übersicht](Home) · [Fähigkeiten →](Fähigkeiten) · [▶ Jetzt spielen](https://ralf1108.github.io/CouchFight/)
