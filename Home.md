@@ -35,7 +35,7 @@ Womit du kämpfst · [44 Einträge ansehen](Waffen)
 
 [<img src="bilder/faehigkeiten/extra.gif" width="300" alt="Fähigkeiten">](Fähigkeiten)
 
-Verbesserungen, Verschlechterungen und Fundstücke · [42 Einträge ansehen](Fähigkeiten)
+Verbesserungen, Verschlech­terungen und Fundstücke · [42 Einträge ansehen](Fähigkeiten)
 
 ### [Monster](Monster)
 

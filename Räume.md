@@ -14,7 +14,7 @@ Besiege alle Gegner, dann öffnet sich die Tür. Weiter geht es, wenn alle Spiel
 
 <img src="bilder/level/shop.gif" width="260" alt="Trödelladen">
 
-Einmal je Ebene. Links liegen sechs Waffen, in der Mitte sechs Verbesserungen, jedes Mal andere. Rechts gibt es zwei Herzen (je 8 Münzen) und einen Schlüssel (10). Der Händler kauft dem Team alle Verschlechterungen ab: Jeder, der lebt, bekommt den vollen Betrag.
+Einmal je Ebene. Links liegen sechs Waffen, in der Mitte sechs Verbesserungen, jedes Mal andere. Rechts gibt es zwei Herzen (je 8 Münzen) und einen Schlüssel (10). Der Händler kauft dem Team gleich beim Betreten alle Verschlechterungen ab: Jeder, der lebt, bekommt den vollen Betrag. An der Lampe steht danach, was er gekauft hat.
 
 ## Spezialräume
 

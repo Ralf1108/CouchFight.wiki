@@ -1,4 +1,4 @@
-*Verbesserungen, Verschlechterungen und Fundstücke.* 42 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
+*Verbesserungen, Verschlech­terungen und Fundstücke.* 42 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
 
 **Abschnitte:** [Verbesserungen](#verbesserungen) (15) · [Verschlechterungen](#verschlechterungen) (22) · [Fundstücke](#fundstücke) (5)
 
