@@ -1,6 +1,6 @@
-*Kampfraum, Laden und alle Spezialräume.* 19 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
+*Kampfraum, Laden und alle Spezialräume.* 20 Einträge, so wie im Lexikon im Hauptmenü des Spiels. Jedes Bild ist eine echte Spielszene.
 
-**Abschnitte:** [Kampfraum und Laden](#kampfraum-und-laden) (2) · [Spezialräume](#spezialräume) (17)
+**Abschnitte:** [Kampfraum und Laden](#kampfraum-und-laden) (2) · [Spezialräume](#spezialräume) (18)
 
 ## Kampfraum und Laden
 
@@ -20,7 +20,7 @@ Einmal je Ebene. Links liegen sechs Waffen, in der Mitte sechs Verbesserungen, j
 
 Mindestens einer in jeder Ebene, in einem Lauf nie derselbe zweimal.
 
-> [Labyrinth](#labyrinth) · [Der Boden ist Lava](#der-boden-ist-lava) · [Rutschpartie](#rutschpartie) · [Mottenalarm](#mottenalarm) · [Schatzkammer](#schatzkammer) · [Fließband](#fließband) · [Kissenschlacht](#kissenschlacht) · [Wackelkontakt](#wackelkontakt) · [Doppelgänger](#doppelgänger) · [Mottennester](#mottennester) · [Geisterstunde](#geisterstunde) · [Schaumparty](#schaumparty) · [Pfefferregen](#pfefferregen) · [Waschtag](#waschtag) · [Schweinejagd](#schweinejagd) · [Ungebetene Gäste](#ungebetene-gäste) · [Tanzfläche](#tanzfläche)
+> [Labyrinth](#labyrinth) · [Der Boden ist Lava](#der-boden-ist-lava) · [Rutschpartie](#rutschpartie) · [Mottenalarm](#mottenalarm) · [Schatzkammer](#schatzkammer) · [Fließband](#fließband) · [Kissenschlacht](#kissenschlacht) · [Wackelkontakt](#wackelkontakt) · [Doppelgänger](#doppelgänger) · [Mottennester](#mottennester) · [Geisterstunde](#geisterstunde) · [Schaumparty](#schaumparty) · [Pfefferregen](#pfefferregen) · [Waschtag](#waschtag) · [Schweinejagd](#schweinejagd) · [Ungebetene Gäste](#ungebetene-gäste) · [Tanzfläche](#tanzfläche) · [Handgemenge](#handgemenge)
 
 ### Labyrinth
 
@@ -123,6 +123,12 @@ Gegner kommen in 3 bis 5 Wellen, jede größer und von einer anderen Seite, die 
 <img src="bilder/level/dance.gif" width="260" alt="Tanzfläche">
 
 Keine Gegner, dafür Runden auf bunten Feldern. Mal heißt es „Auf Grün!“, mal leuchtet ein einzelnes Feld: Steh nach zwei, drei Sekunden darauf, sonst brennt es unter dir. Dazwischen saust eine Feuerwand durch den Raum, über die du sprintest. Jeder Treffer kostet ein Herz. Am Ende gibt es Münzen und sicher eine Verbesserung.
+
+### Handgemenge
+
+<img src="bilder/level/brawl.gif" width="260" alt="Handgemenge">
+
+Jeder bekommt für diesen Raum eine zufällige Nahkampfwaffe, vom Nudelholz bis zur Fliegenklatsche. Schießen geht nicht: Lauf an den Kugeln vorbei und hau zu. Danach hast du deine eigene Waffe wieder. Am Ende gibt es sicher eine Verbesserung.
 
 ---
 [← Ebenen](Ebenen) · [Übersicht](Home) · [Möbel →](Möbel) · [▶ Jetzt spielen](https://ralf1108.github.io/CouchFight/)

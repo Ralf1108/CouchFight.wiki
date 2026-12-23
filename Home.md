@@ -59,7 +59,7 @@ Neun Welten vom Wohnzimmer bis unter Wasser · [9 Einträge ansehen](Ebenen)
 
 [<img src="bilder/level/lava.gif" width="260" alt="Räume">](Räume)
 
-Kampfraum, Laden und alle Spezialräume · [19 Einträge ansehen](Räume)
+Kampfraum, Laden und alle Spezialräume · [20 Einträge ansehen](Räume)
 
 ### [Möbel](Möbel)
 
