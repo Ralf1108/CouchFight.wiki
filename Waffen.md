@@ -24,7 +24,7 @@ Schlag direkt vor dir, trifft alle Gegner im Schwung und schleudert sie weg. Kei
 
 <img src="bilder/waffen/keys.gif" width="300" alt="Schlüsselbund">
 
-Drei Schlüssel kreisen zwei Sekunden um dich und treffen alles, was sie berühren. Zielen ist egal.
+Drei Schlüssel kreisen an Ketten zwei Sekunden um dich. Schlüssel und Ketten treffen alles, was sie berühren, auch direkt an dir. Zielen ist egal.
 
 **Schaden:** 3 × 3 · **Schüsse/s:** 0,5 · **Reichweite:** 32 · **Schaden/s:** 12,5
 
