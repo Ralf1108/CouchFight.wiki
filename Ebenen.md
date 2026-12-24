@@ -56,7 +56,7 @@ Toilette, Badewanne, Dusche und Wäscheständer. Von allem etwas: schnelle Krüm
 
 <img src="bilder/level/cellar.gif" width="260" alt="Keller">
 
-Heizkessel, Werkbank, Weinregal und Einmachgläser. Gehört zu den beiden letzten Ebenen mit den zähesten Gegnern.
+Heizkessel, Werkbank, Weinregal und Einmachgläser. Kommt als Ebene 7 oder 8, kurz vor dem Schluss, mit sehr zähen Gegnern.
 
 `Ebene 7 oder 8` `Endgegner: Schleudergang`
 
@@ -64,7 +64,7 @@ Heizkessel, Werkbank, Weinregal und Einmachgläser. Gehört zu den beiden letzte
 
 <img src="bilder/level/garage.gif" width="260" alt="Garage">
 
-Werkbank, Kompressor, eine alte Rostlaube und Benzinkanister. Gehört zu den beiden letzten Ebenen mit den zähesten Gegnern.
+Werkbank, Kompressor, eine alte Rostlaube und Benzinkanister. Kommt als Ebene 7 oder 8, kurz vor dem Schluss, mit sehr zähen Gegnern.
 
 `Ebene 7 oder 8` `Endgegner: Magnet-Magnus`
 

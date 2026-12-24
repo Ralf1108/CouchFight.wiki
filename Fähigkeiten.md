@@ -266,7 +266,7 @@ Frisst alle 4 Sekunden eine deiner Münzen.
 
 <img src="bilder/faehigkeiten/lure.gif" width="300" alt="Lockvogel">
 
-In jedem Raum warten zwei Gegner mehr.
+In fast jedem Raum warten zwei Gegner mehr.
 
 `bringt 40 Münzen`
 

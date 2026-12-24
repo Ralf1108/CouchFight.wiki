@@ -58,7 +58,7 @@ Springt dorthin, wo du gerade stehst, und spritzt beim Landen Kugeln rundum. Dan
 
 <img src="bilder/bosse/ghost.gif" width="300" alt="Laken-Lord">
 
-Verblasst, taucht dicht neben einem Spieler wieder auf und schießt einen Kranz. Solange er blass ist, trifft ihn nichts. Danach dreht er eine Spuk-Spirale, die zur Halbzeit die Richtung wechselt. Unter halbem Leben taucht er dreimal auf und dreht fünf Arme.
+Verblasst, taucht dicht neben einem Spieler wieder auf und schießt einen Kranz. Solange er blass ist, tut seine Berührung nicht weh; treffen kannst du ihn trotzdem. Danach dreht er eine Spuk-Spirale, die zur Halbzeit die Richtung wechselt. Unter halbem Leben taucht er dreimal auf und dreht fünf Arme.
 
 **Leben:** 281–309
 
